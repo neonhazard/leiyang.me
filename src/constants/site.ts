@@ -51,12 +51,11 @@ export const UNCREDITED_TITLES = [
 // Public profiles linked via Person schema `sameAs` — the strongest signal for
 // Google to recognize Lei Yang as a distinct entity. Replace REPLACE_ME with the
 // real profile URLs; entries still containing REPLACE_ME are omitted automatically.
-// Pending: IMDb (credit submitted, awaiting approval), then a Wikidata item
-// that cites IMDb and MobyGames.
+// Pending: a Wikidata item that cites IMDb and MobyGames.
 export const PROFILE_URLS = {
   linkedin: "https://www.linkedin.com/in/lei-yang/",
   mobygames: "https://www.mobygames.com/person/205426/lei-yang/",
-  imdb: "REPLACE_ME",
+  imdb: "https://www.imdb.com/name/nm19131625/",
   wikidata: "REPLACE_ME",
 };
 

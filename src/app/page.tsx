@@ -662,6 +662,7 @@ export default function Home() {
               <ul className="foot-list">
                 <li><a href={PROFILE_URLS.linkedin} target="_blank" rel="me noopener noreferrer">LinkedIn <span className="arr">↗</span></a></li>
                 <li><a href={PROFILE_URLS.mobygames} target="_blank" rel="me noopener noreferrer">MobyGames credits <span className="arr">↗</span></a></li>
+                <li><a href={PROFILE_URLS.imdb} target="_blank" rel="me noopener noreferrer">IMDb <span className="arr">↗</span></a></li>
                 <li><a href="/portfolio/game-animation">Demo Reel <span className="arr">→</span></a></li>
               </ul>
             </div>
